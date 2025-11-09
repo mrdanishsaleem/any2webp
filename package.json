@@ -1,0 +1,20 @@
+{
+  "name": "any2webp",
+  "version": "0.1.0",
+  "description": "Open source batch image to WebP converter (no limits).",
+  "bin": {
+    "any2webp": "./bin/any2webp.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node ./bin/any2webp.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "fast-glob": "^3.3.2",
+    "fs-extra": "^11.2.0",
+    "ora": "^6.3.1",
+    "p-limit": "^4.0.0",
+    "sharp": "^0.33.3"
+  }
+}
